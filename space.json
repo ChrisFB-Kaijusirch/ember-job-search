@@ -1,0 +1,8 @@
+{
+  "description": "A standalone version of the Job Search Hub app for tracking job applications, cover letters, interviews and documents, with a first-run setup wizard.",
+  "entry": "client/dist/index.html",
+  "name": "Job Search Hub Standalone",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "job-search-hub-standalone"
+}

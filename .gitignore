@@ -1,0 +1,13 @@
+node_modules/
+app.db
+app.db-shm
+app.db-wal
+client/dist/
+server/dist/
+.space-build/
+audits/
+local/dist/
+local/job-search-hub.db
+local/job-search-hub.db-shm
+local/job-search-hub.db-wal
+.harness/

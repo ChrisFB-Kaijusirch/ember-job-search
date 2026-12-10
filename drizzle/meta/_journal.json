@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796940131356,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796940131356,
+      "tag": "0002_job_search_hub_tables_with_settings_and_job_boards",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796940482514,
+      "tag": "0003_add_interview_prep_and_debrief",
+      "breakpoints": true
+    }
+  ]
+}
